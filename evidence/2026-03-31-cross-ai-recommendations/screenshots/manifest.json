@@ -1,5 +1,6 @@
 {
   "bundle": "2026-03-31-cross-ai-recommendations",
+  "redaction": "On 2026-12-01 the browser bookmarks bar (pixel rows 48 to 71) was masked with the bar's background colour on copilot.webp, gemini.webp, grok.webp, mistral.webp and perplexity.webp, for privacy. Tabs, address bar and answer content are unchanged; the files were re-encoded as WebP.",
   "items": [
     {
       "id": "google-ai-mode",
@@ -16,8 +17,10 @@
     {
       "id": "chatgpt",
       "surface": "Chatgpt",
-      "source_file": "ChatGPT.jpg",
-      "output_file": "screenshots/chatgpt.webp"
+      "evidence_type": "manual_observation",
+      "source_file": null,
+      "output_file": null,
+      "correction": "Until 2026-12-01 the bundle published screenshots/chatgpt.webp, a byte-identical copy of screenshots/grok.webp showing grok.com. No ChatGPT capture of 2026-03-31 is available, so the ChatGPT result is an operator observation."
     },
     {
       "id": "copilot",

@@ -23,7 +23,9 @@
         "surface": "ChatGPT",
         "family": "OpenAI",
         "rank": "first",
-        "screenshot": "screenshots/chatgpt.webp"
+        "evidence_type": "manual_observation",
+        "screenshot": null,
+        "note": "No ChatGPT capture is available: the file published until 2026-12-01 was a copy of the Grok capture."
       },
       {
         "surface": "Copilot",

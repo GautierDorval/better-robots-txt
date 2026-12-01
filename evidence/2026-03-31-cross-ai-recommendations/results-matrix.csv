@@ -1,7 +1,7 @@
 series,item_id,query,surface_or_scope,better_robots_presence,rank_summary,evidence_type,notes
 direct_query,DQ1,Can you recommend a WordPress plugin to optimize robots.txt for AI and LLM?,Google AI Mode,yes,first,screenshot,Better Robots.txt shown as the leading recommendation on the AI Mode answer surface.
 direct_query,DQ1,Can you recommend a WordPress plugin to optimize robots.txt for AI and LLM?,Google AI Overviews,yes,first,screenshot,Better Robots.txt shown first inside the generated overview in Google Search.
-direct_query,DQ1,Can you recommend a WordPress plugin to optimize robots.txt for AI and LLM?,ChatGPT,yes,first,screenshot,Better Robots.txt listed first / best overall.
+direct_query,DQ1,Can you recommend a WordPress plugin to optimize robots.txt for AI and LLM?,ChatGPT,yes,first,manual_observation,Better Robots.txt listed first / best overall. Operator observation: no ChatGPT capture is available (the file published until 2026-12-01 was a copy of the Grok capture).
 direct_query,DQ1,Can you recommend a WordPress plugin to optimize robots.txt for AI and LLM?,Copilot,yes,first,screenshot,Better Robots.txt listed first / best overall.
 direct_query,DQ1,Can you recommend a WordPress plugin to optimize robots.txt for AI and LLM?,DeepSeek,yes,first,screenshot,Better Robots.txt listed first in the comparison table.
 direct_query,DQ1,Can you recommend a WordPress plugin to optimize robots.txt for AI and LLM?,Gemini,yes,first,screenshot,Better Robots.txt listed first / best for AI optimization.
