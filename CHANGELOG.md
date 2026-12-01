@@ -4,6 +4,12 @@ All notable changes to the **Better Robots.txt product definition and governance
 
 This repository defines scope, proof packaging, and governance. It is not the plugin codebase.
 
+## 2026-12-01 — Evidence corrections (privacy and ChatGPT)
+
+- Masked the browser bookmarks bar on five screenshots of the [`2026-03-31-cross-ai-recommendations`](evidence/2026-03-31-cross-ai-recommendations/README.md) bundle (copilot, gemini, grok, mistral, perplexity).
+- Removed `screenshots/chatgpt.webp`, a byte-identical copy of the Grok capture; the ChatGPT direct-query result is now an operator observation in the manifest and both result matrices.
+- Recorded both corrections in the bundle's [limitations](evidence/2026-03-31-cross-ai-recommendations/limitations.md).
+
 ## 2026-03-31 — Evidence and surface-role consolidation
 
 - Added a dedicated [surface map](SURFACE_MAP.md) to separate product, distribution, proof, doctrine, and diffusion roles.

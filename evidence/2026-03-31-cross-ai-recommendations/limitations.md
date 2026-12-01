@@ -35,3 +35,8 @@ The tested queries were in English and mostly WordPress-specific. Broader, multi
 ## 6. Time sensitivity
 
 Answer-surface results may change quickly. This bundle is a dated observation, not a timeless guarantee.
+
+## 7. Corrections of 2026-12-01
+
+- **ChatGPT has no screenshot.** The file published as `screenshots/chatgpt.webp` until 2026-12-01 was a byte-identical copy of `screenshots/grok.webp` and showed grok.com. No ChatGPT capture of 2026-03-31 is available. The ChatGPT direct-query result is now recorded as an operator observation (`manual_observation`), like the expanded battery, and the duplicate file is removed.
+- **Bookmarks bar masked.** On `copilot.webp`, `gemini.webp`, `grok.webp`, `mistral.webp` and `perplexity.webp`, the browser bookmarks bar (pixel rows 48 to 71) is masked with the bar's background colour, for privacy. Tabs, address bar and answers are unchanged; the files were re-encoded as WebP. Earlier versions of these files remain in the Git history.
