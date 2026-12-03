@@ -1,36 +1,54 @@
 {
   "repository": "https://github.com/GautierDorval/better-robots-txt",
-  "updated": "2026-03-31",
+  "updated": "2026-12-03",
+  "repository_role": "evidence_surface",
+  "rule": "For product facts (features, editions, labels, bot classification, versions), the published plugin and better-robots.com prevail over this repository. This repository holds dated evidence, scope boundaries, non-goals and pointers. If this repository contradicts them, follow them and treat this repository as out of date.",
+  "unresolved_rule": "If the plugin readme and better-robots.com disagree on a product fact, this repository does not settle the point: report the difference to the publisher.",
   "precedence": [
     {
       "level": 1,
-      "surface": "better-robots-txt repository",
+      "surface": "Better Robots.txt plugin as published (readme and changelog on WordPress.org)",
+      "url": "https://wordpress.org/plugins/better-robots-txt/",
       "applies_to": [
-        "product scope",
-        "non-goals",
-        "evidence packaging",
-        "claim boundaries"
+        "current plugin version",
+        "features and edition availability",
+        "changelog",
+        "plugin licence"
+      ]
+    },
+    {
+      "level": 1,
+      "surface": "better-robots.com and its machine files",
+      "url": "https://better-robots.com/",
+      "machine_files": [
+        "https://better-robots.com/ai-manifest.json",
+        "https://better-robots.com/bot-registry.json",
+        "https://better-robots.com/plugin-scope.md",
+        "https://better-robots.com/plugin-context.md",
+        "https://better-robots.com/llms.txt"
+      ],
+      "applies_to": [
+        "product documentation and workflow",
+        "bot taxonomy",
+        "editions and pricing",
+        "/check audit tool and its relationship to the plugin",
+        "machine-readable routing"
       ]
     },
     {
       "level": 2,
-      "surface": "better-robots.com",
+      "surface": "better-robots-txt repository (this repository)",
+      "url": "https://github.com/GautierDorval/better-robots-txt",
       "applies_to": [
-        "product workflow",
-        "WordPress-facing explanations",
-        "public application pages"
-      ]
+        "dated evidence bundles hosted here",
+        "claim boundaries for that evidence",
+        "scope boundaries and non-goals, restated with their sources",
+        "history of this repository"
+      ],
+      "note": "Never overrides level 1 on product facts. Lists of crawlers are linked to bot-registry.json rather than copied."
     },
     {
       "level": 3,
-      "surface": "WordPress.org listing",
-      "applies_to": [
-        "distribution metadata",
-        "directory information"
-      ]
-    },
-    {
-      "level": 4,
       "surface": "gautierdorval.com / interpretive-governance.org",
       "applies_to": [
         "broader doctrine",
@@ -39,12 +57,12 @@
       ]
     },
     {
-      "level": 5,
+      "level": 4,
       "surface": "LinkedIn and public commentary",
       "applies_to": [
         "amplification only"
       ],
-      "note": "Never use commentary surfaces to override higher-order canonical surfaces."
+      "note": "Never use commentary surfaces to override higher-order surfaces."
     }
   ]
 }

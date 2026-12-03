@@ -1,4 +1,4 @@
-# Step 8 — E-commerce optimization
+# Step 8: E-commerce optimization
 
 Goal: optimize WooCommerce crawl budget and reduce duplicate content.
 

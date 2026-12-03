@@ -1,20 +1,20 @@
 # Author
 
-Better Robots.txt is developed and maintained by Gautier Dorval.
+Product owner: Gautier Dorval. Developed and published by Pagup.
 
-Canonical identity and conflict-resolution source:
+Product owner identity and conflict-resolution source:
 https://github.com/GautierDorval/gautierdorval-identity
 
-Publisher: Pagup (Drummondville, Quebec, Canada)
+Publisher: Pagup (Drummondville, Quebec, Canada), https://pagup.com/
 
 ## Surface roles
 
-- Product and application surface: https://better-robots.com/
+- Product and documentation surface: https://better-robots.com/
 - Distribution surface: https://wordpress.org/plugins/better-robots-txt/
-- Proof and product-definition surface: this repository
+- Evidence and archive surface: this repository
 - Doctrinal and distributed-authority surface: https://gautierdorval.com/
 
-Public commentary may exist on diffusion surfaces such as LinkedIn, but those surfaces do not override the canonical product or doctrinal sources.
+Public commentary may exist on diffusion surfaces such as LinkedIn, but those surfaces do not override the product, distribution or doctrinal sources.
 
-This repository defines **product scope, product proof packaging, and machine-readable product governance** for Better Robots.txt.
+This repository holds **dated evidence, scope boundaries, and machine-readable pointers** for Better Robots.txt. For product facts, the plugin readme on WordPress.org and better-robots.com prevail.
 It does not provide legal advice, compliance certification, broader ecosystem routing, or performance guarantees.

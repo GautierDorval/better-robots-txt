@@ -1,4 +1,4 @@
-# Step 9 — Resources & assets
+# Step 9: Resources & assets
 
 Goal: control how bots access important static resources.
 

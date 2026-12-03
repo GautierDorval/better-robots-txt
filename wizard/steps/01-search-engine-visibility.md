@@ -1,4 +1,4 @@
-# Step 1 — Search engine visibility
+# Step 1: Search engine visibility
 
 Goal: control which classic search engines can crawl and index the site.
 
