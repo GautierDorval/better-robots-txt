@@ -1,54 +1,77 @@
 # Product scope
 
-This document defines the scope boundaries of Better Robots.txt.
+This document restates the scope boundaries of Better Robots.txt for plugin version **3.2.0**, with the source of each point.
+For product facts, the [plugin readme on WordPress.org](https://wordpress.org/plugins/better-robots-txt/) and [better-robots.com](https://better-robots.com/) prevail; the site's own scope file is [plugin-scope.md](https://better-robots.com/plugin-scope.md).
 
 Better Robots.txt is a WordPress plugin whose purpose is to help website owners **generate and govern** their `robots.txt` and closely related machine-governance surfaces through explicit, reviewable configuration.
 
-It exists to reduce ambiguity in machine access, especially in an environment where “crawling” now includes:
+It exists to reduce ambiguity in machine access, especially in an environment where "crawling" now includes:
 
 - classic search indexing,
 - AI search and answer retrieval,
-- user-initiated AI browsing,
+- fetches triggered by a user inside an AI product,
 - training and dataset collection,
+- advertising landing-page review,
 - scraping and abusive automation.
 
 Better Robots.txt makes policy intent visible and reviewable.
-It does not claim to enforce behavior.
+It does not claim to enforce behaviour.
 
 See also: [non-goals](non-goals.md), [terminology](terminology.md), [SURFACE_MAP.md](SURFACE_MAP.md), and the [March 2026 evidence bundle](evidence/2026-03-31-cross-ai-recommendations/README.md).
 
 ## In scope
 
-### 1) Robots.txt governance
+### 1) Robots.txt generation and review
 
-- Generate `robots.txt` rules using presets (modes) plus configurable modules.
-- Keep configuration human-readable and reviewable.
+- Generate `robots.txt` rules from presets (modes) plus configurable modules, in a guided wizard of fifteen steps (0 to 14).
+- Show the generated file in a final **Review & Save** step, with the changes since the last save, before anything is published.
 - Support both:
-  - **Virtual robots.txt** (WordPress-generated output), and
-  - **Physical robots.txt** (file in web root, edition-dependent).
+  - **Virtual robots.txt** (WordPress-generated output), in every edition, and
+  - **Physical robots.txt** (file in the web root), in Pro and Premium. Since 3.1.8, saving in physical-file mode no longer overwrites a manually managed `robots.txt`.
+- Refuse to save, import or restore when custom rules contradict a managed choice (OAI-AdsBot since 3.1.8, `__usage_ai-training` since 3.2.0), and allow one settings write at a time (3.2.0).
 
-### 2) AI and LLM governance signals
+### 2) Crawler families
 
-- Block common AI training crawlers.
-- Allow or block AI search and answer engines.
-- Declare AI usage signals using Cloudflare-compatible directives:
-  - `search`
-  - `ai-input`
-  - `ai-train`
+The plugin keeps AI-related agents in separate families. The canonical classification is [bot-registry.json](https://better-robots.com/bot-registry.json) on better-robots.com; the examples below come from the plugin readme 3.2.0 and match the registry (version 1.1.0, updated 2026-11-30).
 
-### 3) Optional AI policy file output
+| Family | Examples | Where it is set | Editions |
+| --- | --- | --- | --- |
+| AI training crawlers and control tokens | GPTBot, ClaudeBot; Google-Extended is a control token with no crawler of its own | Step 2, AI Training Protection; per-crawler rules | Protection in every edition; per-crawler rules in Pro and Premium; "Block All AI Training Bots" in Premium |
+| AI search and discovery crawlers | OAI-SearchBot, PerplexityBot, Claude-SearchBot | Step 2, global allow or block; per-crawler rules | Global choice in every edition; per-crawler rules in Pro and Premium |
+| User-triggered fetchers | ChatGPT-User, Perplexity-User, Claude-User | Per-crawler rules | Pro and Premium |
+| Advertising crawlers | OAI-AdsBot | Step 11, ChatGPT Ads | Every edition |
+| Policy token (not a crawler) | `__usage_ai-training` | Step 2, AI training preference | Every edition; path exceptions in Pro and Premium |
 
-- Provide a virtual `/llms.txt` surface, editable by the site owner when available in the relevant edition.
+User-triggered fetchers act on user requests; depending on the provider, `robots.txt` may not apply to them in the same way as to automated crawlers.
 
-### 4) Crawl-budget hygiene and noise reduction
+Classic families keep their own modules: search engines (Step 1), SEO tools (Step 3), bad bots (Step 4), archive services (Step 5), and social preview crawlers (Step 10).
+
+### 3) Usage preferences and signals
+
+- **Shared AI training preference** (3.2.0, every edition): no preference, a refusal, or a favourable preference, written with `__usage_ai-training` in a dedicated group. See the [shared AI training preference guide](https://better-robots.com/ai-training-preference-signal).
+- **Content usage signals** (Pro and Premium): a `Content-signal` line with `search`, `ai-input` and `ai-train`, written in the general group since 3.1.8. See [content usage signals](docs/content-usage-signals.md).
+- The two mechanisms are separate; no rule decides which one prevails.
+
+### 4) Optional machine-readable surfaces
+
+- A virtual `/llms.txt`, editable by the site owner, in Pro and Premium.
+- Interpretive Governance references: optional link relations in the HTML head and a local `/.well-known/ai-governance.json` pointer. See [Interpretive Governance references](docs/ssa-head-links.md).
+
+### 5) Crawl-budget hygiene and noise reduction
 
 - Block crawl traps, spam surfaces, feeds, and other low-value endpoints.
-- Provide optional bot lists (bad bots, SEO intelligence tools, archive layers, etc.).
+- Clean up WooCommerce cart, checkout, account and parameter URLs.
+- Provide optional bot lists (bad bots, SEO tools, archive services).
 
-### 5) Product-proof and scope anchoring
+### 6) Import of /check recommendations
 
-- Define product scope, non-goals, terminology, examples, and UI-aligned governance intent for Better Robots.txt itself.
-- Package public evidence bundles when product-layer answer claims are discussed.
+- [/check](https://better-robots.com/check) is a free external audit application on better-robots.com, not the plugin runtime.
+- Pro and Premium can import its `better-robots-config` JSON recommendations, with a preview, a backup, an import history, and a 7-day rollback (since 3.1.0).
+
+### 7) Evidence and scope anchoring (this repository)
+
+- Package dated public evidence when product-layer answer claims are discussed.
+- Restate scope boundaries, non-goals and terminology with pointers to the sources that state product facts.
 
 ## Operational answer territory
 
@@ -68,8 +91,11 @@ Better Robots.txt is **not**:
 - a content optimization engine,
 - a hard enforcement or crawler-obedience mechanism,
 - a firewall / WAF,
+- a bot authentication or crawler identity verification system,
 - an anti-DDoS solution,
 - a legal compliance system,
+- an ad approval or campaign management tool,
+- a way to give AI agents access to WordPress (PAGUP Agent Control is a separate product),
 - a multisite authority arbiter,
 - a doctrine repository for the entire ecosystem,
 - a proof that a given third-party site is live-configured in a specific way.
