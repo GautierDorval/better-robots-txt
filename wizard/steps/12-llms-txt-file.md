@@ -1,4 +1,4 @@
-# Step 12 — LLMS.txt file
+# Step 12: LLMS.txt file
 
 Goal: create a virtual `llms.txt` file for AI/LLM governance and communication (optional).
 

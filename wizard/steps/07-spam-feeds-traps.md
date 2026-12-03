@@ -1,4 +1,4 @@
-# Step 7 — Spam, feeds & crawl traps
+# Step 7: Spam, feeds & crawl traps
 
 Goal: block spam surfaces, feed readers, and crawl trap URLs.
 

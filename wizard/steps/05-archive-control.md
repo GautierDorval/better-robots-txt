@@ -1,4 +1,4 @@
-# Step 5 — Archive & Wayback control
+# Step 5: Archive & Wayback control
 
 Goal: control whether Archive.org and similar services can archive the site.
 

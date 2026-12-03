@@ -1,4 +1,4 @@
-# Step 10 — Social media crawlers
+# Step 10: Social media crawlers
 
 Goal: control whether social platforms can crawl the site to build link previews.
 
