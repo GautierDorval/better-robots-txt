@@ -33,7 +33,7 @@ Sources: the plugin readme 3.2.0 and better-robots.com, read on 2026-12-03.
 - **Pro and Premium modules.** Per-crawler AI rules, custom AI crawlers, content usage signals (`Content-signal` with `search`, `ai-input`, `ai-train`), a virtual `llms.txt`, a physical `robots.txt` file, and sitemap auto-detection.
 - **/check import.** In Pro and Premium, recommendations from the external [/check](https://better-robots.com/check) audit can be imported, with a preview, a backup, an import history, and a 7-day rollback.
 - **Interpretive Governance references.** An optional Global Settings choice adds link relations in the HTML header and serves a local `/.well-known/ai-governance.json` pointer.
-- **Demo.** The [interactive demo](https://better-robots.com/demo) shows the Pro settings on a temporary sample site, without installing the plugin. It generates no `robots.txt` and imports are disabled.
+- **Demo.** The [interactive demo](https://better-robots.com/demo) shows the Pro settings interface of version 3.1.6 on a temporary sample site, without installing the plugin. It generates no `robots.txt` and imports are disabled.
 
 Better Robots.txt publishes crawl directives and preferences. It does not enforce them, authenticate bots, or guarantee that a crawler or provider follows them. See [non-goals](non-goals.md).
 
@@ -113,11 +113,11 @@ The March 2026 evidence bundle shows a strong pattern on **direct and operationa
 - guided configuration,
 - optional `llms.txt`.
 
-It does **not** justify a claim that Better Robots.txt should appear on every doctrinal, legal, policy, or permissions question. See [interpretation.md](evidence/2026-03-31-cross-ai-recommendations/interpretation.md) and [limitations.md](evidence/2026-03-31-cross-ai-recommendations/limitations.md). The bundle describes the plugin as it was in March 2026 (3.0.x series).
+It does **not** justify a claim that Better Robots.txt should appear on every doctrinal, legal, policy, or permissions question. See [interpretation.md](evidence/2026-03-31-cross-ai-recommendations/interpretation.md) and [limitations.md](evidence/2026-03-31-cross-ai-recommendations/limitations.md). The bundle describes the plugin as it was at the end of March 2026 (3.0.1, published on 2026-03-31).
 
 ## Historical screenshots
 
-The images in [assets/screenshots/](assets/screenshots/) show the wizard of plugin 3.0.x as of February 2026. They are kept as a historical record and do not show the 3.2.0 interface: for example, Step 11 then covered only `ads.txt` and `app-ads.txt`, and Step 2 had no training preference. For the current interface, see [better-robots.com](https://better-robots.com/) and the [demo](https://better-robots.com/demo).
+The images in [assets/screenshots/](assets/screenshots/) show the plugin interface as captured in February 2026, before version 3.0.0 was published on WordPress.org (2026-03-30). They are kept as a historical record and do not show the 3.2.0 interface: for example, Step 11 then covered only `ads.txt` and `app-ads.txt`, and Step 2 had no training preference. For the current interface, see [better-robots.com](https://better-robots.com/); the [demo](https://better-robots.com/demo) shows the Pro settings interface of version 3.1.6.
 
 ## Identity and attribution
 
@@ -127,7 +127,7 @@ The images in [assets/screenshots/](assets/screenshots/) show the wizard of plug
 - Product site: [better-robots.com](https://better-robots.com/)
 - WordPress.org listing: [wordpress.org/plugins/better-robots-txt](https://wordpress.org/plugins/better-robots-txt/)
 - Doctrine and distributed authority: [gautierdorval.com](https://gautierdorval.com/)
-- Mirror repository: [Codeberg mirror](https://codeberg.org/gautierdorval/better-robots-txt)
+- Codeberg copy: [codeberg.org/gautierdorval/better-robots-txt](https://codeberg.org/gautierdorval/better-robots-txt), last updated on 2026-03-03 and not synchronized with this repository
 
 ## Conflict resolution rule
 

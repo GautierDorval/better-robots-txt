@@ -2,7 +2,7 @@
 
 Goal: "Control how advertising crawlers and ad networks reach your site: ChatGPT Ads landing pages and seller declaration files" (plugin 3.2.0).
 
-In the February 2026 interface (plugin 3.0.x), this repository documented the step as "Revenue & monetization", covering only `ads.txt` and `app-ads.txt`.
+In the interface captured in February 2026 (before version 3.0.0), this repository documented the step as "Revenue & monetization", covering only `ads.txt` and `app-ads.txt`.
 
 ## ChatGPT Ads (OAI-AdsBot)
 

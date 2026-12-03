@@ -27,18 +27,18 @@ Documents Better Robots.txt plugin **3.2.0**, published on 2026-12-01. From this
 
 The v6.9.x numbers were documentation numbers of this repository. No 6.x version of the plugin exists.
 
-| Repository version | Date | Plugin version documented |
+| Repository version | Date | Plugin version published on WordPress.org at that date |
 | --- | --- | --- |
-| v6.9.1 | 2026-02-26 | 3.0.x (wizard and screenshots of February 2026) |
-| v6.9.2 | 2026-03-29 | 3.0.x |
-| v6.9.3 (GitHub release; entry "2026-03-31" below) | 2026-03-31 | 3.0.x |
-| no number (entry "2026-12-01" below) | 2026-12-01 | none: corrections to the March 2026 evidence only |
+| v6.9.1 | 2026-02-26 | 2.0.4 (the wizard reference and screenshots show the interface captured in February 2026, before 3.0.0) |
+| v6.9.2 | 2026-03-29 | 2.0.4 (3.0.0 followed on 2026-03-30) |
+| v6.9.3 (GitHub release; entry "2026-03-31" below) | 2026-03-31 | 3.0.1 (published that day; 3.0.0 on 2026-03-30) |
+| no number (entry "2026-12-01" below) | 2026-12-01 | 3.2.0 (published that day); the entry only corrects the March 2026 evidence |
 | v3.2.0 | 2026-12-03 | 3.2.0 |
 
 ### Corrections
 
-- **v6.9.3 release notes.** The GitHub release notes of v6.9.3 (2026-03-31) list four files that never existed in this repository: `claims/product-claims.md`, `claims/non-guarantees.md`, `claims/scope-boundary.md`, and `artefacts/better-robots-txt.answer-surfaces.json`. They also give "v6.9.1" as the "current documented UI version", but no plugin version 6.9.1 exists: v6.9.1 is the number of this repository's entry of 2026-02-26, which documented plugin 3.0.x.
-- **Screenshots.** The v6.9.1 entry (2026-02-26) says the wizard reference matched "the current UI screenshots". That held for plugin 3.0.x in February 2026 only. The 16 images in [assets/screenshots/](assets/screenshots/) show that historical interface and do not match plugin 3.2.0. They are kept, not regenerated, and are now labelled as the historical 3.0.x interface wherever they are referenced.
+- **v6.9.3 release notes.** The GitHub release notes of v6.9.3 (2026-03-31) list four files that never existed in this repository: `claims/product-claims.md`, `claims/non-guarantees.md`, `claims/scope-boundary.md`, and `artefacts/better-robots-txt.answer-surfaces.json`. They also give "v6.9.1" as the "current documented UI version", but no plugin version 6.9.1 exists: v6.9.1 is the number of this repository's entry of 2026-02-26, which documented the interface captured in February 2026, before version 3.0.0.
+- **Screenshots.** The v6.9.1 entry (2026-02-26) says the wizard reference matched "the current UI screenshots". That held for the plugin interface as captured in February 2026, before version 3.0.0 was published on WordPress.org (2026-03-30) only. The 16 images in [assets/screenshots/](assets/screenshots/) show that historical interface and do not match plugin 3.2.0. They are kept, not regenerated, and are now labelled as the February 2026 interface wherever they are referenced.
 - **CITATION.cff** gave version 6.9.2 with the date 2026-03-31, while the release of that day was v6.9.3. It now gives 3.2.0 and 2026-12-03.
 
 ## 2026-12-01 — Evidence corrections (privacy and ChatGPT)
@@ -92,4 +92,4 @@ Published on GitHub as release v6.9.3; see the corrections in the v3.2.0 entry a
 - Added machine-readable artifacts (`.json`, `.jsonld`) for canonical scope anchoring.
 - Added screenshot archive and contact sheet for auditability.
 
-> Correction (2026-12-03): the screenshots and this wizard reference matched plugin 3.0.x as of February 2026 only. See the v3.2.0 entry above.
+> Correction (2026-12-03): the screenshots and this wizard reference matched the plugin interface as captured in February 2026, before version 3.0.0 was published on WordPress.org (2026-03-30) only. See the v3.2.0 entry above.

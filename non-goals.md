@@ -33,7 +33,7 @@ This repository is **not** trying to become:
 - the plugin codebase,
 - the source of current product facts (the plugin readme on WordPress.org and better-robots.com prevail),
 - a copy of the crawler lists maintained in [bot-registry.json](https://better-robots.com/bot-registry.json),
-- a record of the current user interface (the images in `assets/screenshots/` show plugin 3.0.x as of February 2026),
+- a record of the current user interface (the images in `assets/screenshots/` show the interface captured in February 2026, before version 3.0.0),
 - the public marketing site,
 - the WordPress.org listing,
 - the global doctrinal surface,

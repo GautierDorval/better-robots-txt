@@ -63,7 +63,7 @@ Plugin 3.2.0, published on 2026-12-01. The plugin readme on [WordPress.org](http
 
 ## Do the screenshots in this repository show the current interface?
 
-No. The images in `assets/screenshots/` show the wizard of plugin 3.0.x as of February 2026. They are a historical record. For the current interface, see [better-robots.com](https://better-robots.com/) and the [demo](https://better-robots.com/demo).
+No. The images in `assets/screenshots/` show the plugin interface as captured in February 2026, before version 3.0.0 was published on WordPress.org (2026-03-30). They are a historical record. For the current interface, see [better-robots.com](https://better-robots.com/); the [demo](https://better-robots.com/demo) shows the Pro settings interface of version 3.1.6.
 
 ## Does this repository define the wider ecosystem?
 

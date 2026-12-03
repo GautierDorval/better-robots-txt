@@ -30,7 +30,7 @@ Its machine-readable twin is [artefacts/surface-map.json](artefacts/surface-map.
 
 **URL:** https://better-robots.com/demo
 
-**Role:** try the Pro settings on a temporary sample site without installing the plugin. The demo generates no robots.txt or other output files, and imports are disabled.
+**Role:** try the Pro settings interface of version 3.1.6 on a temporary sample site without installing the plugin. The demo generates no robots.txt or other output files, and imports are disabled.
 
 ### 1c. Editions and paid plans
 
@@ -78,7 +78,7 @@ Its machine-readable twin is [artefacts/surface-map.json](artefacts/surface-map.
 
 **URL:** https://pagup.com/
 
-**Role:** developer and publisher of the plugin; public portfolio of Pagup properties at https://pagup.com/properties/.
+**Role:** developer and publisher of the plugin; public portfolio of Pagup properties at https://pagup.com/en/properties/.
 
 ## 5. Doctrinal and distributed-authority surface
 

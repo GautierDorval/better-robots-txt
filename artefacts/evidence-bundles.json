@@ -7,7 +7,7 @@
       "path": "evidence/2026-03-31-cross-ai-recommendations/",
       "status": "public",
       "observed_on": "2026-03-31",
-      "product_state": "Historical: the plugin was in its 3.0.x series in March 2026. The bundle does not describe plugin 3.2.0.",
+      "product_state": "Historical: the published plugin was 3.0.1 on 2026-03-31 (3.0.0 on 2026-03-30). The bundle does not describe plugin 3.2.0.",
       "last_corrected": "2026-12-01",
       "corrections": "evidence/2026-03-31-cross-ai-recommendations/limitations.md",
       "site_summary": "https://better-robots.com/cases/cross-ai-recommendation-march-2026",

@@ -108,7 +108,7 @@
       "role": "developer_and_publisher",
       "canonical_for": [
         "publisher identity",
-        "public portfolio of Pagup properties (https://pagup.com/properties/)"
+        "public portfolio of Pagup properties (https://pagup.com/en/properties/)"
       ],
       "not_for": [
         "plugin documentation"

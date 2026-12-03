@@ -1,6 +1,6 @@
 # Wizard reference
 
-This reference describes the settings wizard of plugin **3.2.0**, from the plugin's interface labels. For the current wording of each screen, [better-robots.com](https://better-robots.com/) and the plugin itself prevail; the [demo](https://better-robots.com/demo) shows the Pro settings without installing the plugin.
+This reference describes the settings wizard of plugin **3.2.0**, from the plugin's interface labels. For the current wording of each screen, [better-robots.com](https://better-robots.com/) and the plugin itself prevail; the [demo](https://better-robots.com/demo) shows the Pro settings interface of version 3.1.6 without installing the plugin.
 
 The Better Robots.txt wizard is designed to be:
 
@@ -30,7 +30,7 @@ Edition markers (Free, Pro, Premium) follow the badges of the 3.2.0 interface an
 
 ## Historical screenshots
 
-The images in [../assets/screenshots/](../assets/screenshots/) show the wizard of **plugin 3.0.x as of February 2026**. They are a historical record, not the current interface: for example, Step 11 then covered only `ads.txt` and `app-ads.txt`, and Step 2 had no AI training preference. Their file names keep the February 2026 step names (for example `step-03-seo-tool-crawlers.jpg` and `step-11-revenue-monetization.jpg`).
+The images in [../assets/screenshots/](../assets/screenshots/) show **the plugin interface as captured in February 2026, before version 3.0.0 was published on WordPress.org (2026-03-30)**. They are a historical record, not the current interface: for example, Step 11 then covered only `ads.txt` and `app-ads.txt`, and Step 2 had no AI training preference. Their file names keep the February 2026 step names (for example `step-03-seo-tool-crawlers.jpg` and `step-11-revenue-monetization.jpg`).
 
 ## Related references
 
