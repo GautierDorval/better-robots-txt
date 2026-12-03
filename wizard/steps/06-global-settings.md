@@ -16,7 +16,7 @@ Footer signature:
 AI Governance Links:
 - Checkbox "Declare Interpretive Governance references in the site header": "Adds optional link relations in the HTML header pointing to the site crawl policy and the Interpretive Governance reference (SSA-E) used by Better Robots.txt."
 - When enabled, the plugin adds three link elements to the HTML `<head>` (the site's `robots.txt`, the site's `/.well-known/ai-governance.json`, and a `rel="help"` link to https://interpretive-governance.org/) and serves a local `/.well-known/ai-governance.json` pointer.
-- Earlier documentation called this option "AI Governance (SSA)". Details: [Interpretive Governance references](../../docs/ssa-head-links.md).
+- Earlier documentation called this option "AI Governance (SSA)". Details: [Interpretive Governance references](../../docs/interpretive-governance-references.md).
 
 Core WordPress Protection ("Control access to sensitive WordPress directories and files"), one switch each:
 - Block WP Admin: `/wp-admin/`

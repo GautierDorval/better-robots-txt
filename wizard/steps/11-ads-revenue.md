@@ -6,7 +6,7 @@ In the February 2026 interface (plugin 3.0.x), this repository documented the st
 
 ## ChatGPT Ads (OAI-AdsBot)
 
-Available in every edition (Free, Pro and Premium) since plugin 3.1.8. OAI-AdsBot is OpenAI's crawler that reviews the landing pages submitted as ads on ChatGPT. See [ChatGPT Ads (OAI-AdsBot)](https://better-robots.com/chatgpt-ads-robots-txt) on better-robots.com.
+Available in every edition (Free, Pro and Premium) since plugin 3.1.8. OAI-AdsBot is OpenAI's crawler that reviews the landing pages submitted as ads on ChatGPT. See [ChatGPT Ads (OAI-AdsBot)](../../docs/chatgpt-ads-oai-adsbot.md) and the [ChatGPT Ads access guide](https://better-robots.com/chatgpt-ads-robots-txt) on better-robots.com.
 
 OAI-AdsBot policy (one choice):
 - **Follow existing rules**: adds no OAI-AdsBot rule. Your custom rules or the general rules (`User-agent: *`) keep deciding. This does not mean that crawling is allowed. A missing setting, for example after an upgrade, means this choice.

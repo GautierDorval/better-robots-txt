@@ -48,14 +48,14 @@ Classic families keep their own modules: search engines (Step 1), SEO tools (Ste
 
 ### 3) Usage preferences and signals
 
-- **Shared AI training preference** (3.2.0, every edition): no preference, a refusal, or a favourable preference, written with `__usage_ai-training` in a dedicated group. See the [shared AI training preference guide](https://better-robots.com/ai-training-preference-signal).
+- **Shared AI training preference** (3.2.0, every edition): no preference, a refusal, or a favourable preference, written with `__usage_ai-training` in a dedicated group. See [AI training preference](docs/ai-training-preference.md).
 - **Content usage signals** (Pro and Premium): a `Content-signal` line with `search`, `ai-input` and `ai-train`, written in the general group since 3.1.8. See [content usage signals](docs/content-usage-signals.md).
 - The two mechanisms are separate; no rule decides which one prevails.
 
 ### 4) Optional machine-readable surfaces
 
 - A virtual `/llms.txt`, editable by the site owner, in Pro and Premium.
-- Interpretive Governance references: optional link relations in the HTML head and a local `/.well-known/ai-governance.json` pointer. See [Interpretive Governance references](docs/ssa-head-links.md).
+- Interpretive Governance references: optional link relations in the HTML head and a local `/.well-known/ai-governance.json` pointer. See [Interpretive Governance references](docs/interpretive-governance-references.md).
 
 ### 5) Crawl-budget hygiene and noise reduction
 

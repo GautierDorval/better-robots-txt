@@ -20,6 +20,7 @@ The step keeps AI-related agents in separate families: training crawlers and con
   - A **Generated result** panel shows the lines added and the preference for the paths you examine, and lists declarations of the token outside the managed group. It describes the generated file, not the file your site serves; check that from outside with [/check](https://better-robots.com/check).
   - Saving is blocked while the token is also declared outside the managed group (custom rules, a custom crawler list or another setting) or the rules cannot be read with certainty for it. Resolving a conflict never deletes your custom rules.
   - The choice leaves AI Training Protection, AI search, ChatGPT Ads (OAI-AdsBot), content signals and per-crawler choices unchanged. A preference does not block access, is not a licence, and does not guarantee that a provider applies it.
+  - See [AI training preference](../../docs/ai-training-preference.md).
 - **ChatGPT Ads (OAI-AdsBot)** reminder: shows the current advertising choice, with an "Open in Step 11" button.
 
 ## Path exceptions (Pro and Premium)
