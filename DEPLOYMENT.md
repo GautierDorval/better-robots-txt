@@ -35,7 +35,7 @@ Current public bundle:
 
 ## Versioning
 
-Repository releases are named after the plugin version they document (for example v3.2.0). The version appears in three places that must agree:
+Repository releases are named after the plugin version they document (for example v3.2.0). The version appears in three places that must agree, which `scripts/validate_artifacts.py` checks:
 
 - `softwareVersion` in `artefacts/better-robots-txt.product.jsonld`,
 - `version` in `artefacts/better-robots-txt.scope.json`,
