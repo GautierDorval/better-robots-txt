@@ -1,14 +1,18 @@
 {
   "@context": "https://schema.org",
   "@type": "DefinedTermSet",
-  "name": "Better Robots.txt — product scope (canonical)",
-  "version": "6.9.2",
+  "name": "Better Robots.txt: product scope boundaries (evidence repository)",
+  "version": "3.2.0",
+  "dateModified": "2026-12-03",
   "inLanguage": "en",
-  "about": "Canonical scope boundaries, role boundaries, non-goals, and answer-surface claim limits for the Better Robots.txt WordPress plugin.",
+  "about": "Scope boundaries, non-goals, and answer-surface claim limits for the Better Robots.txt WordPress plugin, as documented for plugin version 3.2.0. Product facts come from the plugin readme on WordPress.org and from better-robots.com, which prevail over this file.",
   "url": "https://github.com/GautierDorval/better-robots-txt",
   "isBasedOn": [
     "https://wordpress.org/plugins/better-robots-txt/",
-    "https://better-robots.com/"
+    "https://better-robots.com/plugin-scope.md",
+    "https://better-robots.com/plugin-context.md",
+    "https://better-robots.com/bot-registry.json",
+    "https://better-robots.com/ai-manifest.json"
   ],
   "subjectOf": [
     "https://github.com/GautierDorval/better-robots-txt/blob/main/SURFACE_MAP.md",
@@ -18,27 +22,52 @@
     {
       "@type": "DefinedTerm",
       "name": "robots.txt governance",
-      "description": "Generating and governing robots.txt rules via explicit settings and reviewable intent signaling."
+      "description": "Generating a robots.txt from presets and modules in a guided wizard, with a Review & Save preview before publication. Virtual output in every edition; physical file in Pro and Premium."
     },
     {
       "@type": "DefinedTerm",
-      "name": "AI training protection",
-      "description": "Blocking known AI training crawlers via robots.txt user-agent directives."
+      "name": "AI training crawlers and control tokens",
+      "description": "Crawlers and vendor control tokens associated with model training. Examples from the plugin readme 3.2.0: GPTBot, ClaudeBot and the Google-Extended token, which has no crawler of its own. The AI Training Protection switch disallows them. Classification source: https://better-robots.com/bot-registry.json."
     },
     {
       "@type": "DefinedTerm",
-      "name": "AI search allowance",
-      "description": "Allowing or blocking user-facing AI search and answer engines via user-agent directives."
+      "name": "AI search and discovery crawlers",
+      "description": "Crawlers that index content for AI search and answers, such as OAI-SearchBot, PerplexityBot and Claude-SearchBot (plugin readme 3.2.0). Every edition chooses a global allow or block policy; Pro and Premium add per-crawler rules."
+    },
+    {
+      "@type": "DefinedTerm",
+      "name": "User-triggered fetchers",
+      "description": "Agents that fetch a page on a user request, such as ChatGPT-User, Perplexity-User and Claude-User (plugin readme 3.2.0). A separate family since plugin 3.1.2; robots.txt may not apply to them in the same way as to automated crawlers."
+    },
+    {
+      "@type": "DefinedTerm",
+      "name": "Advertising crawler (OAI-AdsBot)",
+      "description": "OpenAI's crawler that reviews the landing pages submitted as ads on ChatGPT. Since plugin 3.1.8, Step 11 (Ads & Revenue) sets its policy in Free, Pro and Premium: follow existing rules, allow public pages while keeping site exclusions, or disallow."
+    },
+    {
+      "@type": "DefinedTerm",
+      "name": "Shared AI training preference (__usage_ai-training)",
+      "description": "A robots.txt policy token, not a crawler, defined by an individual IETF Internet-Draft under discussion. Since plugin 3.2.0, Step 2 lets every edition express no preference, a refusal, or a favourable preference; Pro and Premium add path exceptions. A preference does not block access and is not a licence."
     },
     {
       "@type": "DefinedTerm",
       "name": "Content usage signals",
-      "description": "Cloudflare-compatible signals: search, ai-input, ai-train."
+      "description": "A Content-signal line (search, ai-input, ai-train) written in the general User-agent: * group since plugin 3.1.8. Pro and Premium. Separate from __usage_ai-training, with no defined precedence between them."
     },
     {
       "@type": "DefinedTerm",
       "name": "llms.txt",
-      "description": "Optional virtual /llms.txt file for AI/LLM governance communication."
+      "description": "Optional virtual /llms.txt file with owner-written Markdown content. Pro and Premium."
+    },
+    {
+      "@type": "DefinedTerm",
+      "name": "Interpretive Governance references",
+      "description": "Optional Global Settings option that adds link relations in the HTML head (robots.txt, /.well-known/ai-governance.json, and a rel=help link to interpretive-governance.org) and serves a local /.well-known/ai-governance.json pointer."
+    },
+    {
+      "@type": "DefinedTerm",
+      "name": "/check recommendation import",
+      "description": "/check is a free external audit application on better-robots.com, not the plugin runtime. Pro and Premium can import its better-robots-config JSON recommendations, with preview, backup, import history and a 7-day rollback."
     },
     {
       "@type": "DefinedTerm",
@@ -52,15 +81,35 @@
     },
     {
       "@type": "DefinedTerm",
-      "name": "proof surface",
-      "description": "A surface used to package scope boundaries, non-goals, evidence bundles, and claim limits."
+      "name": "evidence surface",
+      "description": "A surface used to package dated evidence, scope boundaries, non-goals and claim limits, with pointers to the sources that state product facts."
     }
   ],
   "additionalProperty": [
     {
       "@type": "PropertyValue",
       "name": "repository_role",
-      "value": "canonical-product-proof-and-governance"
+      "value": "evidence-and-scope-boundary-surface"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "documented_plugin_version",
+      "value": "3.2.0"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "product_fact_precedence",
+      "value": "For product facts (features, editions, labels, bot classification, versions), the plugin readme on WordPress.org and better-robots.com prevail over this repository."
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "bot_taxonomy_source",
+      "value": "https://better-robots.com/bot-registry.json"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "examples_note",
+      "value": "Crawler names above are short examples taken from the plugin readme 3.2.0 and checked against bot-registry.json (registry 1.1.0, updated 2026-11-30). The registry and the readme prevail."
     },
     {
       "@type": "PropertyValue",

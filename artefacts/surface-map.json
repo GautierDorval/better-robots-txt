@@ -1,19 +1,75 @@
 {
   "repository": "https://github.com/GautierDorval/better-robots-txt",
-  "updated": "2026-03-31",
+  "updated": "2026-12-03",
+  "precedence": "https://github.com/GautierDorval/better-robots-txt/blob/main/artefacts/source-precedence.json",
   "surfaces": [
     {
       "name": "better-robots.com",
       "url": "https://better-robots.com/",
-      "role": "product_application",
+      "role": "product_documentation",
       "canonical_for": [
-        "product workflow",
-        "WordPress use cases",
-        "public machine routing"
+        "product documentation and workflow",
+        "bot taxonomy (bot-registry.json)",
+        "plugin scope (plugin-scope.md, plugin-context.md)",
+        "machine-readable routing (ai-manifest.json, llms.txt)",
+        "editions and pricing"
+      ],
+      "machine_files": [
+        "https://better-robots.com/ai-manifest.json",
+        "https://better-robots.com/bot-registry.json",
+        "https://better-robots.com/plugin-scope.md",
+        "https://better-robots.com/llms.txt"
       ],
       "not_for": [
-        "proof bundles",
         "doctrine arbitration"
+      ]
+    },
+    {
+      "name": "Better Robots /check",
+      "url": "https://better-robots.com/check",
+      "role": "audit_tool",
+      "canonical_for": [
+        "external audit of a site's public crawler-governance posture",
+        "better-robots-config JSON recommendations"
+      ],
+      "not_for": [
+        "plugin runtime state",
+        "proof that the plugin is installed or configured on an audited site"
+      ],
+      "note": "Pro and Premium can import /check recommendations into the plugin, with preview, backup and a 7-day rollback."
+    },
+    {
+      "name": "Better Robots.txt demo",
+      "url": "https://better-robots.com/demo",
+      "role": "demo",
+      "canonical_for": [
+        "trying the Pro settings on a temporary sample site without installing the plugin"
+      ],
+      "not_for": [
+        "robots.txt output: the demo generates no robots.txt or other output files, and imports are disabled"
+      ]
+    },
+    {
+      "name": "Editions and paid plans",
+      "url": "https://better-robots.com/pricing",
+      "role": "editions_and_plans",
+      "canonical_for": [
+        "Free, Pro and Premium comparison",
+        "paid plan links (Freemius checkout), also listed under plans in ai-manifest.json"
+      ],
+      "not_for": [
+        "feature availability claims that contradict the plugin readme"
+      ]
+    },
+    {
+      "name": "Cross-AI recommendation case, March 2026",
+      "url": "https://better-robots.com/cases/cross-ai-recommendation-march-2026",
+      "role": "evidence_summary",
+      "canonical_for": [
+        "public summary of the March 2026 observation"
+      ],
+      "not_for": [
+        "the full evidence bundle, which this repository hosts"
       ]
     },
     {
@@ -21,28 +77,41 @@
       "url": "https://wordpress.org/plugins/better-robots-txt/",
       "role": "distribution",
       "canonical_for": [
-        "plugin listing",
-        "directory metadata",
-        "installation"
+        "plugin listing and installation",
+        "plugin readme: current version, changelog, edition notes",
+        "directory metadata"
       ],
       "not_for": [
-        "proof bundles",
+        "evidence bundles",
         "doctrinal distinctions"
       ]
     },
     {
-      "name": "better-robots-txt repo",
+      "name": "better-robots-txt repository",
       "url": "https://github.com/GautierDorval/better-robots-txt",
-      "role": "proof_definition",
+      "role": "evidence_archive",
       "canonical_for": [
-        "scope",
-        "non-goals",
-        "artefacts",
-        "evidence bundles"
+        "dated evidence bundles",
+        "claim boundaries",
+        "scope boundaries and non-goals, with pointers to their sources",
+        "history of this repository"
       ],
       "not_for": [
-        "plugin codebase",
-        "portfolio discovery"
+        "current product facts (see better-robots.com and WordPress.org)",
+        "current user interface",
+        "plugin codebase"
+      ]
+    },
+    {
+      "name": "Pagup",
+      "url": "https://pagup.com/",
+      "role": "developer_and_publisher",
+      "canonical_for": [
+        "publisher identity",
+        "public portfolio of Pagup properties (https://pagup.com/properties/)"
+      ],
+      "not_for": [
+        "plugin documentation"
       ]
     },
     {
@@ -55,7 +124,20 @@
         "category formation"
       ],
       "not_for": [
-        "plugin installation"
+        "plugin installation",
+        "product facts"
+      ]
+    },
+    {
+      "name": "interpretive-governance.org",
+      "url": "https://interpretive-governance.org/",
+      "role": "normative_doctrine",
+      "canonical_for": [
+        "conceptual and normative doctrine",
+        "the Interpretive Governance reference that the plugin's optional header links point to"
+      ],
+      "not_for": [
+        "product scope arbitration"
       ]
     },
     {

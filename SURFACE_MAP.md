@@ -1,54 +1,86 @@
 # Surface map
 
 This file maps the main surfaces that can be referenced in relation to Better Robots.txt.
+Its machine-readable twin is [artefacts/surface-map.json](artefacts/surface-map.json).
 
-## 1. Product and application surface
+## 1. Product and documentation surface
 
 **URL:** https://better-robots.com/
 
 **Role:**
-- human-facing product explanation,
-- WordPress-specific use cases,
-- settings pages,
-- machine-readable public routing,
-- conversion surface.
+- product documentation and workflow,
+- WordPress-specific use cases and settings pages,
+- the bot taxonomy: [bot-registry.json](https://better-robots.com/bot-registry.json),
+- plugin scope: [plugin-scope.md](https://better-robots.com/plugin-scope.md) and [plugin-context.md](https://better-robots.com/plugin-context.md),
+- machine-readable routing: [ai-manifest.json](https://better-robots.com/ai-manifest.json) and [llms.txt](https://better-robots.com/llms.txt),
+- editions and pricing.
 
 **Do not use it for:**
-- canonical proof bundles,
 - ecosystem-wide doctrinal arbitration.
+
+### 1a. /check audit tool
+
+**URL:** https://better-robots.com/check
+
+**Role:** external audit of a site's public crawler-governance posture, with `better-robots-config` JSON recommendations that Pro and Premium can import into the plugin.
+
+**Do not use it for:** plugin runtime state. A /check report is not proof that the plugin is installed or configured on the audited site.
+
+### 1b. Demo
+
+**URL:** https://better-robots.com/demo
+
+**Role:** try the Pro settings on a temporary sample site without installing the plugin. The demo generates no robots.txt or other output files, and imports are disabled.
+
+### 1c. Editions and paid plans
+
+**URL:** https://better-robots.com/pricing
+
+**Role:** Free, Pro and Premium comparison, and the links to the paid plans (sold through Freemius checkout; also listed under `plans` in ai-manifest.json).
+
+### 1d. March 2026 case page
+
+**URL:** https://better-robots.com/cases/cross-ai-recommendation-march-2026
+
+**Role:** public summary of the March 2026 observation. The full bundle lives in this repository (section 3).
 
 ## 2. Distribution surface
 
 **URL:** https://wordpress.org/plugins/better-robots-txt/
 
 **Role:**
-- plugin listing,
-- distribution,
-- install path,
+- plugin listing, distribution and install path,
+- the plugin readme: current version, changelog and edition notes,
 - public directory metadata.
 
 **Do not use it for:**
-- detailed proof packaging,
+- detailed evidence packaging,
 - doctrinal distinctions,
 - cross-site authority arbitration.
 
-## 3. Proof and product-definition surface
+## 3. Evidence and archive surface (this repository)
 
 **URL:** https://github.com/GautierDorval/better-robots-txt
 
 **Role:**
-- scope boundary,
-- non-goals,
-- machine-readable artefacts,
-- evidence bundles,
-- source precedence.
+- dated evidence bundles,
+- claim boundaries,
+- scope boundaries and non-goals, with pointers to their sources,
+- machine-readable artefacts and the history of this repository.
 
 **Do not use it for:**
+- current product facts (use sections 1 and 2),
+- the current user interface,
 - plugin code delivery,
-- generic portfolio discovery,
 - wider doctrine ownership.
 
-## 4. Doctrinal and distributed-authority surface
+## 4. Publisher
+
+**URL:** https://pagup.com/
+
+**Role:** developer and publisher of the plugin; public portfolio of Pagup properties at https://pagup.com/properties/.
+
+## 5. Doctrinal and distributed-authority surface
 
 **URL:** https://gautierdorval.com/
 
@@ -60,19 +92,20 @@ This file maps the main surfaces that can be referenced in relation to Better Ro
 
 **Do not use it for:**
 - day-to-day plugin installation,
-- direct plugin directory metadata.
+- product facts.
 
-## 5. Normative doctrine surface
+## 6. Normative doctrine surface
 
 **URL:** https://interpretive-governance.org/
 
 **Role:**
-- conceptual and normative doctrine.
+- conceptual and normative doctrine,
+- the Interpretive Governance reference that the plugin's optional header links point to.
 
 **Do not use it for:**
 - product-specific scope arbitration unless it is explicitly linked back through the distributed-authority model.
 
-## 6. Commentary and diffusion surfaces
+## 7. Commentary and diffusion surfaces
 
 **Examples:** LinkedIn posts, summaries, public commentary.
 
@@ -82,12 +115,13 @@ This file maps the main surfaces that can be referenced in relation to Better Ro
 - public narrative.
 
 **Rule:**
-These surfaces are useful for visibility, but they are never the final authority when product scope, proof, or doctrine conflicts exist.
+These surfaces are useful for visibility, but they are never the final authority when product scope, evidence, or doctrine conflicts exist.
 
 ## Source precedence summary
 
-1. This repository for product scope, evidence, and non-goals.
-2. better-robots.com for product workflow and WordPress-facing application pages.
-3. WordPress.org for distribution metadata.
-4. gautierdorval.com / interpretive-governance.org for broader doctrine and cross-surface routing.
-5. Commentary surfaces for amplification only.
+1. For product facts (features, editions, labels, bot classification, versions): the plugin as published on WordPress.org and better-robots.com with its machine files. If they disagree, this repository does not settle the point.
+2. This repository for the dated evidence it hosts, claim boundaries, and scope boundaries restated with their sources. It never overrides level 1 on product facts.
+3. gautierdorval.com / interpretive-governance.org for broader doctrine and cross-surface routing.
+4. Commentary surfaces for amplification only.
+
+Machine-readable version: [artefacts/source-precedence.json](artefacts/source-precedence.json).

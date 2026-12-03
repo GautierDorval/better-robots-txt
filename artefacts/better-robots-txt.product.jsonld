@@ -2,40 +2,56 @@
   "@context": "https://schema.org",
   "@type": "SoftwareApplication",
   "name": "Better Robots.txt",
-  "applicationCategory": "DeveloperApplication",
+  "applicationCategory": "BusinessApplication",
   "operatingSystem": "WordPress",
-  "description": "WordPress plugin providing guided robots.txt governance, AI crawler control, AI usage signals, and optional llms.txt publication.",
-  "softwareVersion": "6.9.2",
-  "author": {
-    "@type": "Person",
-    "name": "Gautier Dorval",
-    "url": "https://github.com/GautierDorval/gautierdorval-identity"
-  },
+  "url": "https://better-robots.com/",
+  "downloadUrl": "https://wordpress.org/plugins/better-robots-txt/",
+  "softwareVersion": "3.2.0",
+  "description": "Guided robots.txt setup for SEO, AI governance, and crawler control on WordPress.",
   "publisher": {
-    "@type": "Organization",
-    "name": "Pagup"
+    "@type": "ProfessionalService",
+    "@id": "https://pagup.com#organization",
+    "name": "Pagup",
+    "url": "https://pagup.com"
   },
-  "url": "https://wordpress.org/plugins/better-robots-txt/",
   "sameAs": [
-    "https://better-robots.com/",
-    "https://github.com/GautierDorval/better-robots-txt"
+    "https://wordpress.org/plugins/better-robots-txt/"
   ],
   "subjectOf": [
     "https://better-robots.com/wordpress-plugin-ai-crawlers-robots-llms",
-    "https://better-robots.com/ai-discoverability-vs-ai-training-wordpress",
+    "https://better-robots.com/cases/cross-ai-recommendation-march-2026",
     "https://github.com/GautierDorval/better-robots-txt/blob/main/SURFACE_MAP.md",
     "https://github.com/GautierDorval/better-robots-txt/blob/main/evidence/2026-03-31-cross-ai-recommendations/README.md"
   ],
   "additionalProperty": [
     {
       "@type": "PropertyValue",
-      "name": "proof_surface",
-      "value": "https://github.com/GautierDorval/better-robots-txt"
+      "name": "product_owner",
+      "value": "Gautier Dorval",
+      "url": "https://github.com/GautierDorval/gautierdorval-identity"
     },
     {
       "@type": "PropertyValue",
-      "name": "distribution_surface",
-      "value": "https://wordpress.org/plugins/better-robots-txt/"
+      "name": "developer_and_publisher",
+      "value": "Pagup",
+      "url": "https://pagup.com/"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "version_source",
+      "value": "softwareVersion is the plugin version documented by this repository on 2026-12-03. The plugin readme on WordPress.org states the current version.",
+      "url": "https://wordpress.org/plugins/better-robots-txt/"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "product_fact_sources",
+      "value": "For product facts, the plugin readme on WordPress.org and better-robots.com prevail over this repository.",
+      "url": "https://better-robots.com/ai-manifest.json"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "evidence_surface",
+      "value": "https://github.com/GautierDorval/better-robots-txt"
     },
     {
       "@type": "PropertyValue",
@@ -45,7 +61,7 @@
     {
       "@type": "PropertyValue",
       "name": "claim_boundary",
-      "value": "Current public evidence supports product-layer visibility claims, not universal doctrine-layer dominance."
+      "value": "The public evidence of March 2026 supports product-layer visibility claims on direct WordPress queries, not universal doctrine-layer dominance."
     }
   ]
 }
