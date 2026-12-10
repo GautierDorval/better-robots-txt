@@ -2,10 +2,10 @@
   "@context": "https://schema.org",
   "@type": "DefinedTermSet",
   "name": "Better Robots.txt: product scope boundaries (evidence repository)",
-  "version": "3.2.0",
-  "dateModified": "2026-12-03",
+  "version": "3.2.1",
+  "dateModified": "2026-12-10",
   "inLanguage": "en",
-  "about": "Scope boundaries, non-goals, and answer-surface claim limits for the Better Robots.txt WordPress plugin, as documented for plugin version 3.2.0. Product facts come from the plugin readme on WordPress.org and from better-robots.com, which prevail over this file.",
+  "about": "Scope boundaries, non-goals, and answer-surface claim limits for the Better Robots.txt WordPress plugin, as documented for plugin version 3.2.1. Product facts come from the plugin readme on WordPress.org and from better-robots.com, which prevail over this file.",
   "url": "https://github.com/GautierDorval/better-robots-txt",
   "isBasedOn": [
     "https://wordpress.org/plugins/better-robots-txt/",
@@ -94,7 +94,7 @@
     {
       "@type": "PropertyValue",
       "name": "documented_plugin_version",
-      "value": "3.2.0"
+      "value": "3.2.1"
     },
     {
       "@type": "PropertyValue",

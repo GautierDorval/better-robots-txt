@@ -28,7 +28,7 @@ See also: [non-goals](non-goals.md), [terminology](terminology.md), [SURFACE_MAP
 - Support both:
   - **Virtual robots.txt** (WordPress-generated output), in every edition, and
   - **Physical robots.txt** (file in the web root), in Pro and Premium. Since 3.1.8, saving in physical-file mode no longer overwrites a manually managed `robots.txt`.
-- Refuse to save, import or restore when custom rules contradict a managed choice (OAI-AdsBot since 3.1.8, `__usage_ai-training` since 3.2.0), and allow one settings write at a time (3.2.0).
+- Refuse to save, import or restore when custom rules contradict a managed choice (OAI-AdsBot since 3.1.8, `__usage_ai-training` since 3.2.0), refuse to save or import while a custom rule has no `User-agent` line above it (3.2.1), and allow one settings write at a time (3.2.0).
 
 ### 2) Crawler families
 

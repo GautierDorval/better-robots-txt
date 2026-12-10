@@ -4,6 +4,18 @@ All notable changes to the **Better Robots.txt evidence repository** will be doc
 
 This repository holds dated evidence, scope boundaries, and pointers. It is not the plugin codebase: the plugin's own changelog is in its [readme on WordPress.org](https://wordpress.org/plugins/better-robots-txt/).
 
+## v3.2.1 (2026-12-10): alignment with plugin 3.2.1
+
+Documents Better Robots.txt plugin **3.2.1**, published on 2026-12-09.
+
+### Changes
+
+- Artefacts: `softwareVersion` 3.2.1 in the product JSON-LD, version 3.2.1 in scope.json and in the routing record example; CITATION.cff gives 3.2.1 and 2026-12-10. [README](README.md): documented version 3.2.1, sources read on 2026-12-10.
+- Custom rules: since 3.2.1 a custom rule needs a `User-agent` line above it; Step 13 names the lines that have none and offers a one-click correction, and saving or importing is refused until every rule has one ([robots.txt output](docs/robots-txt-output.md), [step 13](wizard/steps/13-advanced-settings.md), [scope](scope.md)).
+- Crawl delay (Pro and Premium): written at the end of the general group since 3.2.1 ([robots.txt output](docs/robots-txt-output.md), [step 13](wizard/steps/13-advanced-settings.md)).
+- AI search: Step 2 says what each choice writes; [step 02](wizard/steps/02-ai-llm-governance.md) names the seven crawlers that "Block All AI Search" disallows.
+- The correspondence table below gains the v3.2.1 row.
+
 ## v3.2.0 (2026-12-03): alignment with plugin 3.2.0
 
 Documents Better Robots.txt plugin **3.2.0**, published on 2026-12-01. From this entry on, repository releases are named after the plugin version they document.
@@ -34,6 +46,7 @@ The v6.9.x numbers were documentation numbers of this repository. No 6.x version
 | v6.9.3 (GitHub release; entry "2026-03-31" below) | 2026-03-31 | 3.0.1 (published that day; 3.0.0 on 2026-03-30) |
 | no number (entry "2026-12-01" below) | 2026-12-01 | 3.2.0 (published that day); the entry only corrects the March 2026 evidence |
 | v3.2.0 | 2026-12-03 | 3.2.0 |
+| v3.2.1 | 2026-12-10 | 3.2.1 (published on 2026-12-09) |
 
 ### Corrections
 

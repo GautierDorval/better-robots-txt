@@ -5,7 +5,7 @@ Better Robots.txt is a WordPress plugin for **guided crawl governance**. It gene
 This repository is the **evidence and archive surface** for Better Robots.txt: dated evidence, scope boundaries, non-goals, and pointers to the sources that state product facts.
 It is **not** the plugin codebase, and it is **not** the authority for current product facts.
 
-**Documented plugin version: 3.2.0**, published on 2026-12-01. The current version and the full changelog are in the [plugin readme on WordPress.org](https://wordpress.org/plugins/better-robots-txt/).
+**Documented plugin version: 3.2.1**, published on 2026-12-09. The current version and the full changelog are in the [plugin readme on WordPress.org](https://wordpress.org/plugins/better-robots-txt/).
 
 ## Where product facts live
 
@@ -21,15 +21,16 @@ For product facts (features, editions, labels, bot classification, versions), th
 | Editions and pricing | [better-robots.com/pricing](https://better-robots.com/pricing) |
 | Dated evidence and its claim boundaries | **This repository** |
 
-## What Better Robots.txt does (plugin 3.2.0)
+## What Better Robots.txt does (plugin 3.2.1)
 
-Sources: the plugin readme 3.2.0 and better-robots.com, read on 2026-12-03.
+Sources: the plugin readme 3.2.1 and better-robots.com, read on 2026-12-10.
 
 - **Guided wizard.** Fifteen steps (0 to 14), four starting modes (Essential, AI-First, Fortress, Custom), and a final Review & Save step with a preview of the generated `robots.txt` and the changes since the last save.
 - **Classic crawl control.** Search engine visibility, SEO tool crawlers, bad bots, archive services, spam and feed paths, crawl traps, WooCommerce cleanup, CSS, JavaScript and images, social preview crawlers, `ads.txt` and `app-ads.txt`, crawl-delay and custom rules.
 - **Separate AI crawler families.** AI training crawlers and control tokens, AI search and discovery crawlers, user-triggered fetchers, and the advertising crawler OAI-AdsBot are handled separately. The classification follows [bot-registry.json](https://better-robots.com/bot-registry.json); see [terminology](terminology.md).
 - **ChatGPT Ads (OAI-AdsBot).** Since 3.1.8, a dedicated policy in Step 11 (Ads & Revenue), in every edition: follow existing rules, allow public pages while keeping site exclusions, or disallow. Saving stops when custom rules contradict the choice.
 - **Shared AI training preference.** Since 3.2.0, a choice in Step 2, in every edition: express no preference, a refusal, or a favourable preference with the `__usage_ai-training` policy token. Pro and Premium add path exceptions. A preference does not block access and is not a licence.
+- **Custom rules with a `User-agent` line.** Since 3.2.1, a custom rule needs a `User-agent` line above it: Step 13 names the lines that have none and the group they would join, one click writes `User-agent: *` above them, and saving or importing is refused until every rule has one. In Pro and Premium the crawl delay is written inside the general group.
 - **Pro and Premium modules.** Per-crawler AI rules, custom AI crawlers, content usage signals (`Content-signal` with `search`, `ai-input`, `ai-train`), a virtual `llms.txt`, a physical `robots.txt` file, and sitemap auto-detection.
 - **/check import.** In Pro and Premium, recommendations from the external [/check](https://better-robots.com/check) audit can be imported, with a preview, a backup, an import history, and a 7-day rollback.
 - **Interpretive Governance references.** An optional Global Settings choice adds link relations in the HTML header and serves a local `/.well-known/ai-governance.json` pointer.

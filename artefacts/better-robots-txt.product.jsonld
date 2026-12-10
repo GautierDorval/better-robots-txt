@@ -6,7 +6,7 @@
   "operatingSystem": "WordPress",
   "url": "https://better-robots.com/",
   "downloadUrl": "https://wordpress.org/plugins/better-robots-txt/",
-  "softwareVersion": "3.2.0",
+  "softwareVersion": "3.2.1",
   "description": "Guided robots.txt setup for SEO, AI governance, and crawler control on WordPress.",
   "publisher": {
     "@type": "ProfessionalService",
@@ -39,7 +39,7 @@
     {
       "@type": "PropertyValue",
       "name": "version_source",
-      "value": "softwareVersion is the plugin version documented by this repository on 2026-12-03. The plugin readme on WordPress.org states the current version.",
+      "value": "softwareVersion is the plugin version documented by this repository on 2026-12-10. The plugin readme on WordPress.org states the current version.",
       "url": "https://wordpress.org/plugins/better-robots-txt/"
     },
     {
