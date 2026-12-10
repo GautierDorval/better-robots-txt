@@ -32,7 +32,8 @@ Two settings write dedicated groups that the plugin plans and checks on the fina
 Saving, importing and restoring stop before any write when:
 
 - custom rules contradict the selected OAI-AdsBot policy, or cannot be read with certainty for OAI-AdsBot (3.1.8),
-- `__usage_ai-training` is also declared outside the managed group (custom rules, a custom crawler list or another setting), the rules cannot be read with certainty for the token, or path exceptions are not valid next to a choice (3.2.0).
+- `__usage_ai-training` is also declared outside the managed group (custom rules, a custom crawler list or another setting), the rules cannot be read with certainty for the token, or path exceptions are not valid next to a choice (3.2.0),
+- a custom rule has no `User-agent` line above it, so it would join whichever group comes last (3.2.1). This one stops saving, importing and the "Allow AI search now" answer of the AI search notice; restoring an import is not refused, since it puts back what was stored, and the next save is.
 
 The rules to adjust are listed. Resolving a conflict never deletes your custom rules.
 
@@ -43,6 +44,8 @@ One change of the `robots.txt` settings runs at a time (3.2.0): a save, an impor
 The Advanced Settings screen contains a **Custom Rules** box.
 
 - Custom rules are appended **after all generated rules**.
+- Each rule needs a `User-agent` line above it. Without one, it joins whichever group comes last: the general group, or the group of one named crawler. Since 3.2.1, Step 13 names such lines and the group they would join, and one click writes `User-agent: *` above them.
+- A crawler named in a group reads only the groups that name it, so rules written for `User-agent: *` alone do not reach it; Step 13 names those crawlers (3.2.1).
 - This supports expert fine-tuning without needing to fork a preset.
 
 ## Crawl-delay
@@ -51,6 +54,7 @@ The Advanced Settings screen provides a crawl-delay control in seconds (Pro and 
 
 - `0` = no crawl-delay directive.
 - The UI suggests 5 to 10 seconds on high-traffic sites to reduce server load.
+- Since 3.2.1, the `Crawl-delay` line is written at the end of the general group (`User-agent: *`), as the content signal is since 3.1.8. Before, it came after the last group and applied to whichever group that was.
 
 ## Signature
 

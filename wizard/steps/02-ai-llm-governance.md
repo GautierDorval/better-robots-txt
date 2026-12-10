@@ -8,8 +8,8 @@ The step keeps AI-related agents in separate families: training crawlers and con
 
 - **AI Training Protection** (switch, on by default): "Disallows AI crawlers and control tokens associated with model training, such as GPTBot, ClaudeBot, CCBot and the Google-Extended token." Google-Extended is a control token with no crawler of its own.
 - **AI Search & Answer Engines** (choice; both options are marked Free):
-  - Block All AI Search: disallows the AI search and discovery crawlers.
-  - Allow AI Search Engines (marked Recommended): allows them, while training stays a separate choice.
+  - Block All AI Search: disallows OAI-SearchBot, PerplexityBot, Claude-SearchBot, Applebot, Amazonbot, YouBot and PhindBot (named in the step since 3.2.1).
+  - Allow AI Search Engines (marked Recommended): writes no rule against them, so they follow the general rules; training stays a separate choice (described this way since 3.2.1).
   - The choice applies to the AI search and discovery family, such as OAI-SearchBot, PerplexityBot and Claude-SearchBot. User-triggered fetchers such as ChatGPT-User are a separate family, set per crawler in Pro and Premium.
   - Since plugin 3.1.2, the default AI posture blocks AI training crawlers while allowing AI search and discovery crawlers, and the Free edition's choice is respected in preview, save and output.
 - **AI training preference (shared signal)** (since 3.2.0, marked Free): one choice written with the shared policy token `__usage_ai-training` in the generated robots.txt:
